@@ -11,6 +11,8 @@
 
 ### 建立 router
 
+
+### [發布到 GitHub Pags 上面](https://github.com/Frank0321/taiwan_reservoir/wiki/vue-%E9%83%A8%E5%B1%AC%E5%88%B0-GitHub-Pages-%E4%B8%8A%E9%9D%A2)
 ## 參考資料
 - [水滴滴落產生波紋的動畫](http://demo.datouwang.com/uploads/demo/jiaoben/2019/jiaoben1464/)
 
