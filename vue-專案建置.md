@@ -5,7 +5,15 @@ vue 建置專案的方式有兩種 :
 
 ## 環境確認
 確認是否有安裝好以下的程式
-
+- node
+- yarn / gridsome
+- git
+可用 cmd 確認是否有安裝
+```
+$ node -v
+$ yarn -v / $ gridsome -v
+$ git -version
+```
 
 ## 使用 cli 建置專案
 ### Step 0 
