@@ -27,3 +27,4 @@
 
 ## 參考資料
 - [Day6 如何做出響應式網頁(RWD)？](https://ithelp.ithome.com.tw/articles/10203671)
+- [RWD 響應式網頁](https://medium.com/neptune-coding/html-css%E6%95%99%E5%AD%B8-11-rwd-%E9%9F%BF%E6%87%89%E5%BC%8F%E7%B6%B2%E9%A0%81-c6865c68936d)
