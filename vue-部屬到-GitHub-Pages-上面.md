@@ -50,6 +50,7 @@
 ### 3. 使用 Git 將資料推上去
 1. 開啟 Git Bash
 2. 指令如 cmd 的方式輸入，先 cd 到專案的目錄底下
+> 或是在專案底下，右鍵點選 Git Bash here
 3. 執行(輸入) sh deploy.sh
    ```
    $ sh deploy.sh
