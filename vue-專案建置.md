@@ -52,6 +52,10 @@ $ vue create my-project //my-project是自己取的專案名稱
 ### Step 7 : Pick additional lint features
 - 選擇`Lint on save`，儲存時就自動檢查排版
 
+###  Pick a unit testing solution
+- 如果在 Step2 有選擇 unit Testing，則會多這個選項
+- 選擇 Jest
+
 ### Step 8 : Where do you prefer placing config for Babel, ESLint, etc.?
 - 選擇`In dedicated config files`
 - 全部都獨立的設定檔比較好管理
@@ -76,3 +80,4 @@ $ vue create my-project //my-project是自己取的專案名稱
 
 ## 參考資料
 - [如何建立一個vue新專案與設定](https://penueling.com/%E6%8A%80%E8%A1%93%E7%AD%86%E8%A8%98/%E5%A6%82%E4%BD%95%E5%BB%BA%E7%AB%8B%E4%B8%80%E5%80%8Bvue%E6%96%B0%E5%B0%88%E6%A1%88%E8%88%87%E8%A8%AD%E5%AE%9A/)
+- [Vue Test Utils](https://medium.com/unalai/jest-%E5%96%AE%E5%85%83%E6%B8%AC%E8%A9%A6%E5%AD%B8%E7%BF%92%E7%AD%86%E8%A8%98-vue-test-utils-%E5%BE%9E%E8%B5%B7%E6%AD%A5%E5%88%B0%E7%B0%A1%E5%96%AE%E6%B8%AC%E8%A9%A6-props-f9ab4079fbc6)
