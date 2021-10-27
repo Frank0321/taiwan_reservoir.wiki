@@ -1,5 +1,7 @@
 
 ## 專案設定
+0. 確認有沒有 node_modules 檔案夾，沒有則使用 terminal 移動到專案，並下 `npm install`
+
 1. File => Project Structure => Modules
 2. delete 目前的專案
    - ![](https://github.com/Frank0321/taiwan_reservoir/blob/master/src/assets/image/Remove%20Module.png)
