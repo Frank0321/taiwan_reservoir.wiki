@@ -1,5 +1,12 @@
 
-## 專案設定
+# 專案設定
+
+## 使用 cmd 啟動
+- 啟動指令 `npm run serve`
+- 如果需要加上 port ，則為 `npm run serve -- -- port 4200`
+
+## 使用 ide 啟動
+
 0. 確認有沒有 node_modules 檔案夾，沒有則使用 terminal 移動到專案，並下 `npm install`
 
 1. File => Project Structure => Modules
